@@ -1,0 +1,15 @@
+﻿<Window x:Class="LabBd_3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Главное меню" Height="350" Width="400">
+    <Grid Background="Bisque">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Button Content="Владельцы" Width="200" Height="40" Click="OpenOwnersWindow"/>
+            <Button Content="Сотрудники" Width="200" Height="40" Click="OpenEmployeesWindow"/>
+            <Button Content="Модели" Width="200" Height="40" Click="OpenModelsWindow"/>
+            <Button Content="Транспортные средства" Width="200" Height="40" Click="OpenVehiclesWindow"/>
+            <Button Content="Журнал регистраций" Width="200" Height="40" Click="OpenJournalWindow"/>
+        </StackPanel>
+    </Grid>
+</Window>
+                 

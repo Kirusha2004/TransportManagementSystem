@@ -1,0 +1,62 @@
+﻿<Window x:Class="LabBd_3.TableWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Таблица" Height="500" Width="1350">
+    <Grid Background="Bisque">
+        <!-- DataGrid -->
+        <DataGrid x:Name="dataGrid" Margin="10,40,595,96" AutoGenerateColumns="True" 
+                  CanUserAddRows="True" CanUserDeleteRows="True" SelectionMode="Extended"/>
+
+        <!-- Панель фильтров -->
+        <StackPanel x:Name="FilterPanel" Margin="760,10,10,10" Orientation="Vertical">
+            <TextBlock x:Name="LabelText1" Text="Фильтр 1:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <TextBox x:Name="TextBoxText1" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelText2" Text="Фильтр 2:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <TextBox x:Name="TextBoxText2" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelDateStart" Text="Дата от:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <DatePicker x:Name="DatePickerStart" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelDateEnd" Text="до:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <DatePicker x:Name="DatePickerEnd" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelIntMin" Text="Число от:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <TextBox x:Name="TextBoxIntMin" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelIntMax" Text="до:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <TextBox x:Name="TextBoxIntMax" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelCombo1" Text="Владелец:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <ComboBox x:Name="ComboBox1" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <TextBlock x:Name="LabelCombo2" Text="Транспортное средство:" Visibility="Collapsed" Margin="0,0,0,5"/>
+            <ComboBox x:Name="ComboBox2" Visibility="Collapsed" Margin="0,0,0,10"/>
+            <Button Content="Применить фильтр" Click="ApplyFilter" Margin="0,10,0,0"/>
+            <Button Content="Сбросить фильтр" Click="ResetFilter" Margin="0,10,0,0"/>
+        </StackPanel>
+
+        <!-- Панель навигации (для Журнал и Транспортные_средства) -->
+        <StackPanel x:Name="NavigatePanel" Margin="760,300,10,10" Orientation="Vertical" Visibility="Collapsed">
+            <Button x:Name="NavigateOwnersButton" Content="Перейти к Владельцы" Width="200" Margin="0,0,0,10" Click="NavigateToOwners" Visibility="Collapsed"/>
+            <Button x:Name="NavigateVehiclesButton" Content="Перейти к Транспортные средства" Width="200" Margin="0,0,0,10" Click="NavigateToVehicles" Visibility="Collapsed"/>
+            <Button x:Name="NavigateEmployeesButton" Content="Перейти к Сотрудники" Width="200" Margin="0,0,0,10" Click="NavigateToEmployees" Visibility="Collapsed"/>
+            <Button x:Name="NavigateModelsButton" Content="Перейти к Модели" Width="200" Margin="0,0,0,10" Click="NavigateToModels" Visibility="Collapsed"/>
+        </StackPanel>
+
+        <!-- TextBox для количества владельцев -->
+        <TextBlock x:Name="OwnerCountLabel" Text="Количество владельцев:" Visibility="Collapsed" Margin="760,260,10,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="OwnerCountTextBox" IsReadOnly="True" Width="200" Margin="760,280,10,0" Visibility="Collapsed" VerticalAlignment="Top"/>
+
+        <!-- Кнопки -->
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Bottom" HorizontalAlignment="Left" 
+                    Margin="10,0,0,10">
+            <Button Content="Первая" Width="80" Click="MoveFirst"/>
+            <Button Content="Предыдущая" Width="100" Click="MovePrevious"/>
+            <Button Content="Следующая" Width="100" Click="MoveNext"/>
+            <Button Content="Последняя" Width="80" Click="MoveLast"/>
+            <Button Content="Добавить" Width="100" Click="AddRecord"/>
+            <Button Content="Сохранить" Width="100" Click="SaveChanges"/>
+            <Button Content="Редактировать" Width="100" Click="EditRecord"/>
+            <Button Content="Удалить" Width="100" Click="DeleteRecord"/>
+            <Button Content="Отмена" Width="100" Click="CancelChanges"/>
+            <Button Content="Обновить" Width="100" Click="UpdateDatabase"/>
+            <Button Content="Закрыть" Width="100" Click="CloseWindow"/>
+            <Button Content="Создать документ" Width="150" Click="GenerateTextDocument"/>
+            <Button Content="Отчет по деятельности" Width="150" Click="OpenReportViewer"/>
+        </StackPanel>
+    </Grid>
+</Window>
