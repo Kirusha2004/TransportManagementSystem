@@ -200,18 +200,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
-    <Compile Include="EmployeesTableWindow.cs" />
-    <Compile Include="GlobalUsings.cs" />
-    <Compile Include="ComboBoxDataLoader.cs" />
     <Compile Include="EditRecordWindow.xaml.cs">
       <DependentUpon>EditRecordWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="FilterManager.cs" />
-    <Compile Include="IDataService.cs" />
-    <Compile Include="JournalTableWindow.cs" />
-    <Compile Include="ModelsTableWindow.cs" />
-    <Compile Include="OwnersTableWindow.cs" />
-    <Compile Include="SqlDataService.cs" />
     <Compile Include="SqlServerTypes\Loader.cs" />
     <Compile Include="TestDbDataSet.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -221,7 +213,6 @@
     <Compile Include="TableWindow .xaml.cs">
       <DependentUpon>TableWindow .xaml</DependentUpon>
     </Compile>
-    <Compile Include="VehiclesTableWindow.cs" />
     <Compile Include="ReportWindow.xaml.cs">
       <DependentUpon>ReportWindow.xaml</DependentUpon>
     </Compile>

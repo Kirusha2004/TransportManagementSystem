@@ -12,7 +12,7 @@ namespace LabBd_3
     public partial class TableWindow : Window
     {
         private static readonly string connectionString =
-            "Data Source=KIRUSHA2022;Initial Catalog=TestDb;User ID=user1;Password=1234;TrustServerCertificate=True;";
+           "Data Source=KIRUSHA2022;Initial Catalog=TestDb;Integrated Security=True;TrustServerCertificate=True;";
         private static readonly List<TableWindow> openWindows = new List<TableWindow>();
         private DataSet dataSet = new DataSet();
         private string tableName;

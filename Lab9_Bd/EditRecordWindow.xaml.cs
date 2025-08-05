@@ -10,7 +10,7 @@ namespace LabBd_3
     public partial class EditRecordWindow : Window
     {
         private readonly string connectionString =
-            "Data Source=KIRUSHA2022;Initial Catalog=TestDb;User ID=user1;Password=1234;TrustServerCertificate=True;";
+           "Data Source=KIRUSHA2022;Initial Catalog=TestDb;Integrated Security=True;TrustServerCertificate=True;";
         private readonly string tableName;
         private readonly DataRow row;
         private readonly bool isNew;
